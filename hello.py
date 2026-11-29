@@ -1,8 +1,16 @@
 import sys
 
 
+def _clean(name: str) -> str:
+    return name.strip() or "world"
+
+
 def greet(name: str = "world") -> str:
-    return f"Hello, {name.strip() or 'world'}!"
+    return f"Hello, {_clean(name)}!"
+
+
+def goodbye(name: str = "world") -> str:
+    return f"Goodbye, {_clean(name)}!"
 
 
 def greet_many(names: list[str]) -> list[str]:

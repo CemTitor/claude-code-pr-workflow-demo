@@ -1,4 +1,4 @@
-from hello import greet, greet_many
+from hello import goodbye, greet, greet_many
 
 
 def test_greet_single():
@@ -20,3 +20,9 @@ def test_greet_many_includes_all_names():
 
 def test_greet_many_empty():
     assert greet_many([]) == []
+
+
+def test_goodbye():
+    assert goodbye("Ali") == "Goodbye, Ali!"
+    assert goodbye("") == "Goodbye, world!"
+    assert goodbye("   ") == "Goodbye, world!"
